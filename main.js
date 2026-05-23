@@ -1,5 +1,5 @@
 // ===== SMOOTH SCROLL =====
-function scrollTo(selector) {
+function goTo(selector) {
   const el = document.querySelector(selector);
   if (el) el.scrollIntoView({ behavior: 'smooth' });
 }
