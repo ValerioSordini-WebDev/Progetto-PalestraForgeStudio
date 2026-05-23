@@ -11,21 +11,21 @@
 <!-- ===== NAVBAR ===== -->
 <header id="navbar">
   <div class="container-wide nav-inner">
-    <a href="#" class="nav-logo" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+    <a href="#" class="nav-logo" onclick="window.goTo({top:0,behavior:'smooth'});return false;">
       <div class="nav-logo-box"><span>FS</span></div>
       <span class="nav-logo-text">Forge <span class="text-orange">Studio</span></span>
     </a>
 
     <nav class="nav-links">
-      <button onclick="scrollTo('#chi-siamo')">Chi Siamo</button>
-      <button onclick="scrollTo('#servizi')">Servizi</button>
-      <button onclick="scrollTo('#trainer')">Trainer</button>
-      <button onclick="scrollTo('#gallery')">Gallery</button>
-      <button onclick="scrollTo('#abbonamenti')">Abbonamenti</button>
-      <button onclick="scrollTo('#contatti')">Contatti</button>
+      <button onclick="goTo('#chi-siamo')">Chi Siamo</button>
+      <button onclick="goTo('#servizi')">Servizi</button>
+      <button onclick="goTo('#trainer')">Trainer</button>
+      <button onclick="goTo('#gallery')">Gallery</button>
+      <button onclick="goTo('#abbonamenti')">Abbonamenti</button>
+      <button onclick="goTo('#contatti')">Contatti</button>
     </nav>
 
-    <button onclick="scrollTo('#contatti')" class="btn-primary nav-cta">Prenota una prova</button>
+    <button onclick="goTo('#contatti')" class="btn-primary nav-cta">Prenota una prova</button>
 
     <button class="nav-hamburger" id="hamburger-btn" aria-label="Menu" onclick="toggleMenu()">
       <svg id="icon-menu" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -35,13 +35,13 @@
 
   <div id="mobile-menu">
     <div class="mobile-menu-inner">
-      <button onclick="scrollTo('#chi-siamo');closeMenu()">Chi Siamo</button>
-      <button onclick="scrollTo('#servizi');closeMenu()">Servizi</button>
-      <button onclick="scrollTo('#trainer');closeMenu()">Trainer</button>
-      <button onclick="scrollTo('#gallery');closeMenu()">Gallery</button>
-      <button onclick="scrollTo('#abbonamenti');closeMenu()">Abbonamenti</button>
-      <button onclick="scrollTo('#contatti');closeMenu()">Contatti</button>
-      <button onclick="scrollTo('#contatti');closeMenu()" class="btn-primary mobile-menu-cta">Prenota una prova</button>
+      <button onclick="goTo('#chi-siamo');closeMenu()">Chi Siamo</button>
+      <button onclick="goTo('#servizi');closeMenu()">Servizi</button>
+      <button onclick="goTo('#trainer');closeMenu()">Trainer</button>
+      <button onclick="goTo('#gallery');closeMenu()">Gallery</button>
+      <button onclick="goTo('#abbonamenti');closeMenu()">Abbonamenti</button>
+      <button onclick="goTo('#contatti');closeMenu()">Contatti</button>
+      <button onclick="goTo('#contatti');closeMenu()" class="btn-primary mobile-menu-cta">Prenota una prova</button>
     </div>
   </div>
 </header>
@@ -71,11 +71,11 @@
       </p>
 
       <div class="hero-ctas" id="hero-ctas">
-        <button onclick="scrollTo('#servizi')" class="btn-primary">
+        <button onclick="goTo('#servizi')" class="btn-primary">
           Scopri i corsi
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
         </button>
-        <button onclick="scrollTo('#contatti')" class="btn-outline">
+        <button onclick="goTo('#contatti')" class="btn-outline">
           Prenota una prova
         </button>
       </div>
@@ -97,7 +97,7 @@
     </div>
   </div>
 
-  <button class="hero-scroll-btn" id="hero-scroll" onclick="scrollTo('#chi-siamo')" aria-label="Scorri in basso">
+  <button class="hero-scroll-btn" id="hero-scroll" onclick="goTo('#chi-siamo')" aria-label="Scorri in basso">
     <span class="hero-scroll-text">Scroll</span>
     <svg class="hero-scroll-icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
   </button>
@@ -170,7 +170,7 @@
         </div>
 
         <div class="reveal reveal-delay-3">
-          <button onclick="scrollTo('#contatti')" class="btn-primary">Vieni a trovarci</button>
+          <button onclick="goTo('#contatti')" class="btn-primary">Vieni a trovarci</button>
         </div>
       </div>
     </div>
@@ -296,7 +296,7 @@
           <h3 class="service-cta-title">Inizia con una consulenza gratuita.</h3>
           <p class="service-cta-p">I nostri trainer ti aiutano a trovare il percorso più adatto ai tuoi obiettivi.</p>
         </div>
-        <button onclick="scrollTo('#contatti')" class="service-cta-btn">Prenota ora</button>
+        <button onclick="goTo('#contatti')" class="service-cta-btn">Prenota ora</button>
       </div>
 
     </div>
@@ -489,7 +489,7 @@
             <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Consulenza iniziale gratuita</span></li>
             <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">App di prenotazione</span></li>
           </ul>
-          <button onclick="scrollTo('#contatti')" class="pricing-cta">Inizia ora</button>
+          <button onclick="goTo('#contatti')" class="pricing-cta">Inizia ora</button>
         </div>
       </div>
 
@@ -513,7 +513,7 @@
             <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">App di prenotazione</span></li>
             <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Check-up composizione corporea</span></li>
           </ul>
-          <button onclick="scrollTo('#contatti')" class="pricing-cta">Scegli questo piano</button>
+          <button onclick="goTo('#contatti')" class="pricing-cta">Scegli questo piano</button>
         </div>
       </div>
 
@@ -538,7 +538,7 @@
             <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">2 sessioni PT incluse/anno</span></li>
             <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Freeze fino a 30 giorni/anno</span></li>
           </ul>
-          <button onclick="scrollTo('#contatti')" class="pricing-cta">Inizia ora</button>
+          <button onclick="goTo('#contatti')" class="pricing-cta">Inizia ora</button>
         </div>
       </div>
     </div>
@@ -787,12 +787,12 @@
         <div>
           <div class="footer-col-title">Link rapidi</div>
           <div class="footer-links">
-            <button onclick="scrollTo('#chi-siamo')">Chi Siamo</button>
-            <button onclick="scrollTo('#servizi')">Servizi</button>
-            <button onclick="scrollTo('#trainer')">Trainer</button>
-            <button onclick="scrollTo('#gallery')">Gallery</button>
-            <button onclick="scrollTo('#abbonamenti')">Abbonamenti</button>
-            <button onclick="scrollTo('#contatti')">Contatti</button>
+            <button onclick="goTo('#chi-siamo')">Chi Siamo</button>
+            <button onclick="goTo('#servizi')">Servizi</button>
+            <button onclick="goTo('#trainer')">Trainer</button>
+            <button onclick="goTo('#gallery')">Gallery</button>
+            <button onclick="goTo('#abbonamenti')">Abbonamenti</button>
+            <button onclick="goTo('#contatti')">Contatti</button>
           </div>
         </div>
 
