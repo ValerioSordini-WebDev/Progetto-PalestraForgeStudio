@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forge Studio — Palestra Milano</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header id="navbar">
+  <div class="container-wide nav-inner">
+    <a href="#" class="nav-logo" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">
+      <div class="nav-logo-box"><span>FS</span></div>
+      <span class="nav-logo-text">Forge <span class="text-orange">Studio</span></span>
+    </a>
+
+    <nav class="nav-links">
+      <button onclick="scrollTo('#chi-siamo')">Chi Siamo</button>
+      <button onclick="scrollTo('#servizi')">Servizi</button>
+      <button onclick="scrollTo('#trainer')">Trainer</button>
+      <button onclick="scrollTo('#gallery')">Gallery</button>
+      <button onclick="scrollTo('#abbonamenti')">Abbonamenti</button>
+      <button onclick="scrollTo('#contatti')">Contatti</button>
+    </nav>
+
+    <button onclick="scrollTo('#contatti')" class="btn-primary nav-cta">Prenota una prova</button>
+
+    <button class="nav-hamburger" id="hamburger-btn" aria-label="Menu" onclick="toggleMenu()">
+      <svg id="icon-menu" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg id="icon-close" viewBox="0 0 24 24" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+
+  <div id="mobile-menu">
+    <div class="mobile-menu-inner">
+      <button onclick="scrollTo('#chi-siamo');closeMenu()">Chi Siamo</button>
+      <button onclick="scrollTo('#servizi');closeMenu()">Servizi</button>
+      <button onclick="scrollTo('#trainer');closeMenu()">Trainer</button>
+      <button onclick="scrollTo('#gallery');closeMenu()">Gallery</button>
+      <button onclick="scrollTo('#abbonamenti');closeMenu()">Abbonamenti</button>
+      <button onclick="scrollTo('#contatti');closeMenu()">Contatti</button>
+      <button onclick="scrollTo('#contatti');closeMenu()" class="btn-primary mobile-menu-cta">Prenota una prova</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-bg">
+    <img src="https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1920&q=85" alt="Forge Studio gym interior" />
+    <div class="hero-overlay-1"></div>
+    <div class="hero-overlay-2"></div>
+  </div>
+
+  <div class="hero-accent-line" id="hero-line"></div>
+
+  <div class="hero-content container-wide">
+    <div class="hero-inner">
+      <span class="label-tag hero-tag" id="hero-tag">Milano, Via Tortona 14</span>
+
+      <h1 class="heading-xl hero-h1" id="hero-h1">
+        Allenati<br>
+        <span class="text-orange">Meglio.</span>
+      </h1>
+
+      <p class="hero-sub" id="hero-sub">
+        Uno spazio pensato per forza, benessere e costanza. Niente caos, niente eccessi.
+        Solo allenamento serio.
+      </p>
+
+      <div class="hero-ctas" id="hero-ctas">
+        <button onclick="scrollTo('#servizi')" class="btn-primary">
+          Scopri i corsi
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+        <button onclick="scrollTo('#contatti')" class="btn-outline">
+          Prenota una prova
+        </button>
+      </div>
+
+      <div class="hero-stats" id="hero-stats">
+        <div>
+          <div class="hero-stat-num">800+</div>
+          <div class="hero-stat-label">Membri attivi</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">12</div>
+          <div class="hero-stat-label">Trainer certificati</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">6</div>
+          <div class="hero-stat-label">Anni di attività</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="hero-scroll-btn" id="hero-scroll" onclick="scrollTo('#chi-siamo')" aria-label="Scorri in basso">
+    <span class="hero-scroll-text">Scroll</span>
+    <svg class="hero-scroll-icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+  </button>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="chi-siamo" class="section-padding">
+  <div class="container-wide">
+    <div class="about-grid">
+
+      <!-- Mosaic -->
+      <div class="about-mosaic reveal-left">
+        <div class="about-img-grid">
+          <div class="about-img-wide">
+            <img src="https://images.pexels.com/photos/3837781/pexels-photo-3837781.jpeg?auto=compress&cs=tinysrgb&w=900&q=85" alt="Sala pesi Forge Studio" />
+          </div>
+          <div class="about-img-sq">
+            <img src="https://images.pexels.com/photos/4397834/pexels-photo-4397834.jpeg?auto=compress&cs=tinysrgb&w=600&q=85" alt="Attrezzi palestra" />
+          </div>
+          <div class="about-img-sq">
+            <img src="https://images.pexels.com/photos/2261477/pexels-photo-2261477.jpeg?auto=compress&cs=tinysrgb&w=600&q=85" alt="Functional training area" />
+          </div>
+        </div>
+        <div class="about-badge">
+          <div class="about-badge-num">Dal 2018</div>
+          <div class="about-badge-sub">A Milano</div>
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div>
+        <div class="reveal">
+          <span class="label-tag" style="display:block;margin-bottom:1rem;">Chi siamo</span>
+          <h2 class="heading-lg about-h2">
+            Non solo una<br>
+            <span class="text-orange">palestra.</span>
+          </h2>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <p class="about-p">
+            Forge Studio nasce con l'idea di creare uno spazio dove allenarsi seriamente,
+            senza caos e senza eccessi. Un ambiente moderno, accessibile e costruito
+            attorno alle persone.
+          </p>
+          <p class="about-p">
+            Siamo una palestra di quartiere con un'anima. Trainer qualificati, attrezzatura
+            professionale, un ambiente che rispetta il tuo ritmo. Che tu voglia perdere peso,
+            costruire massa muscolare o semplicemente sentirti meglio: qui trovi il metodo giusto.
+          </p>
+        </div>
+
+        <div class="reveal reveal-delay-2 about-features">
+          <div class="about-feature">
+            <div class="about-feature-title">Ambiente professionale</div>
+            <div class="about-feature-desc">Attrezzatura di qualità, sempre manutenuta e aggiornata.</div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-title">Community reale</div>
+            <div class="about-feature-desc">Persone vere, con obiettivi reali. Nessuna competizione inutile.</div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-title">Trainer dedicati</div>
+            <div class="about-feature-desc">Seguiti da esperti certificati in ogni fase del percorso.</div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-title">Flessibilità orari</div>
+            <div class="about-feature-desc">Aperto 7 giorni su 7 con orari pensati per la tua routine.</div>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-3">
+          <button onclick="scrollTo('#contatti')" class="btn-primary">Vieni a trovarci</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="servizi" class="section-padding" style="background-color:var(--dark)">
+  <div class="container-wide">
+    <div class="services-header reveal">
+      <span class="label-tag" style="display:block;margin-bottom:1rem;">Servizi</span>
+      <h2 class="heading-lg services-h2">
+        Tutto quello che<br>
+        <span class="text-orange">ti serve.</span>
+      </h2>
+      <p class="services-sub" style="margin-top:1.25rem;">
+        Dalla sala pesi ai corsi in gruppo, ogni servizio è progettato per aiutarti
+        a raggiungere i tuoi obiettivi in modo sostenibile.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- Sala Pesi -->
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-img-wrap">
+          <img class="service-img" src="https://images.pexels.com/photos/1534438/pexels-photo-1534438.jpeg?auto=compress&cs=tinysrgb&w=700&q=80" alt="Sala Pesi" />
+          <div class="service-img-gradient"></div>
+        </div>
+        <div class="service-body">
+          <div class="service-top">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 9h3M15 9h6M3 15h3M15 15h6"/></svg>
+            </div>
+            <span class="service-tag">Accesso libero</span>
+          </div>
+          <h3 class="service-title">Sala Pesi</h3>
+          <p class="service-desc">Area completamente attrezzata con macchine isotoniche, bilancieri, manubri e cavi. Spazio ampio, ventilato e sempre ben tenuto.</p>
+        </div>
+        <div class="service-accent"></div>
+      </div>
+
+      <!-- Personal Training -->
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-img-wrap">
+          <img class="service-img" src="https://images.pexels.com/photos/4162449/pexels-photo-4162449.jpeg?auto=compress&cs=tinysrgb&w=700&q=80" alt="Personal Training" />
+          <div class="service-img-gradient"></div>
+        </div>
+        <div class="service-body">
+          <div class="service-top">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a7.5 7.5 0 0 1 13 0"/></svg>
+            </div>
+            <span class="service-tag">Su appuntamento</span>
+          </div>
+          <h3 class="service-title">Personal Training</h3>
+          <p class="service-desc">Sessioni one-to-one con trainer certificati. Programma personalizzato, monitoraggio progressi e supporto continuo.</p>
+        </div>
+        <div class="service-accent"></div>
+      </div>
+
+      <!-- Functional Training -->
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-img-wrap">
+          <img class="service-img" src="https://images.pexels.com/photos/6456303/pexels-photo-6456303.jpeg?auto=compress&cs=tinysrgb&w=700&q=80" alt="Functional Training" />
+          <div class="service-img-gradient"></div>
+        </div>
+        <div class="service-body">
+          <div class="service-top">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <span class="service-tag">Corsi inclusi</span>
+          </div>
+          <h3 class="service-title">Functional Training</h3>
+          <p class="service-desc">Allenamento funzionale ad alta intensità per migliorare forza, resistenza e coordinazione. Corsi in piccoli gruppi.</p>
+        </div>
+        <div class="service-accent"></div>
+      </div>
+
+      <!-- Mobility -->
+      <div class="service-card reveal reveal-delay-4">
+        <div class="service-img-wrap">
+          <img class="service-img" src="https://images.pexels.com/photos/4056535/pexels-photo-4056535.jpeg?auto=compress&cs=tinysrgb&w=700&q=80" alt="Mobility & Stretching" />
+          <div class="service-img-gradient"></div>
+        </div>
+        <div class="service-body">
+          <div class="service-top">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <span class="service-tag">Corsi inclusi</span>
+          </div>
+          <h3 class="service-title">Mobility & Stretching</h3>
+          <p class="service-desc">Sessioni dedicate alla mobilità articolare, flessibilità e recupero attivo. Essenziale per chi si allena seriamente.</p>
+        </div>
+        <div class="service-accent"></div>
+      </div>
+
+      <!-- Small Group -->
+      <div class="service-card reveal reveal-delay-5">
+        <div class="service-img-wrap">
+          <img class="service-img" src="https://images.pexels.com/photos/6920147/pexels-photo-6920147.jpeg?auto=compress&cs=tinysrgb&w=700&q=80" alt="Small Group Classes" />
+          <div class="service-img-gradient"></div>
+        </div>
+        <div class="service-body">
+          <div class="service-top">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="15" cy="7" r="3"/><path d="M3 21a6 6 0 0 1 12 0"/><path d="M15 14a6 6 0 0 1 6 6"/></svg>
+            </div>
+            <span class="service-tag">Max 8 persone</span>
+          </div>
+          <h3 class="service-title">Small Group Classes</h3>
+          <p class="service-desc">Classi da max 8 persone per un'attenzione personalizzata anche in gruppo. HIIT, circuit training e molto altro.</p>
+        </div>
+        <div class="service-accent"></div>
+      </div>
+
+      <!-- CTA Card -->
+      <div class="service-cta-card reveal reveal-delay-5">
+        <div>
+          <span class="service-cta-tag">Non sai da dove partire?</span>
+          <h3 class="service-cta-title">Inizia con una consulenza gratuita.</h3>
+          <p class="service-cta-p">I nostri trainer ti aiutano a trovare il percorso più adatto ai tuoi obiettivi.</p>
+        </div>
+        <button onclick="scrollTo('#contatti')" class="service-cta-btn">Prenota ora</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRAINERS ===== -->
+<section id="trainer" class="section-padding">
+  <div class="container-wide">
+    <div class="trainers-header">
+      <div class="reveal">
+        <span class="label-tag" style="display:block;margin-bottom:1rem;">Il team</span>
+        <h2 class="heading-lg trainers-h2">
+          I tuoi <span class="text-orange">trainer.</span>
+        </h2>
+      </div>
+      <p class="trainers-sub reveal">
+        Professionisti certificati con anni di esperienza sul campo. Persone reali, non influencer.
+      </p>
+    </div>
+
+    <div class="trainers-grid">
+
+      <!-- Marco -->
+      <div class="trainer-card reveal reveal-delay-1">
+        <div class="trainer-photo">
+          <img class="trainer-img" src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=500&q=85" alt="Marco Ferretti" />
+          <div class="trainer-photo-overlay"></div>
+          <div class="trainer-socials">
+            <button class="trainer-social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button class="trainer-social-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="trainer-info">
+          <div class="trainer-role">Forza & Ipertrofia</div>
+          <h3 class="trainer-name">Marco Ferretti</h3>
+          <p class="trainer-bio">Specializzato in powerlifting e bodybuilding naturale. Lavora con atleti di ogni livello con un approccio basato sulla progressione graduale e sulla qualità del movimento.</p>
+          <div class="trainer-certs">
+            <span class="trainer-cert">ISSA Certified</span>
+            <span class="trainer-cert">FIF Personal Trainer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sara -->
+      <div class="trainer-card reveal reveal-delay-2">
+        <div class="trainer-photo">
+          <img class="trainer-img" src="https://images.pexels.com/photos/3757004/pexels-photo-3757004.jpeg?auto=compress&cs=tinysrgb&w=500&q=85" alt="Sara Montanari" />
+          <div class="trainer-photo-overlay"></div>
+          <div class="trainer-socials">
+            <button class="trainer-social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button class="trainer-social-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="trainer-info">
+          <div class="trainer-role">Preparazione Atletica</div>
+          <h3 class="trainer-name">Sara Montanari</h3>
+          <p class="trainer-bio">Ex atleta di atletica leggera, oggi allena professionisti e amatori con focus su performance, resistenza e prevenzione infortuni. Specializzata in metabolic conditioning.</p>
+          <div class="trainer-certs">
+            <span class="trainer-cert">CONI Certified</span>
+            <span class="trainer-cert">FIF Athletic Trainer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Luca -->
+      <div class="trainer-card reveal reveal-delay-3">
+        <div class="trainer-photo">
+          <img class="trainer-img" src="https://images.pexels.com/photos/1547248/pexels-photo-1547248.jpeg?auto=compress&cs=tinysrgb&w=500&q=85" alt="Luca Carbone" />
+          <div class="trainer-photo-overlay"></div>
+          <div class="trainer-socials">
+            <button class="trainer-social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button class="trainer-social-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="trainer-info">
+          <div class="trainer-role">Mobility & Postura</div>
+          <h3 class="trainer-name">Luca Carbone</h3>
+          <p class="trainer-bio">Fisioterapista e trainer certificato. Unisce la conoscenza anatomica alla pratica sportiva per aiutare i clienti a muoversi meglio, recuperare da infortuni e prevenire dolori cronici.</p>
+          <div class="trainer-certs">
+            <span class="trainer-cert">Fisioterapista</span>
+            <span class="trainer-cert">FMS Certified</span>
+            <span class="trainer-cert">Yoga Alliance</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery" class="section-padding" style="background-color:var(--dark)">
+  <div class="container-wide">
+    <div class="gallery-header reveal">
+      <span class="label-tag" style="display:block;margin-bottom:1rem;">Gallery</span>
+      <h2 class="heading-lg gallery-h2">
+        Entra nell'<span class="text-orange">atmosfera.</span>
+      </h2>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Riga 1: immagine larga + 1 quadrata -->
+      <div class="gallery-item wide reveal reveal-delay-1" onclick="openLightbox('https://images.pexels.com/photos/1552106/pexels-photo-1552106.jpeg?auto=compress&cs=tinysrgb&w=1200&q=90')">
+        <img class="gallery-img" src="https://images.pexels.com/photos/1552106/pexels-photo-1552106.jpeg?auto=compress&cs=tinysrgb&w=900&q=85" alt="Sala pesi" />
+        <div class="gallery-overlay"><div class="gallery-zoom"><div class="gallery-zoom-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div><div class="gallery-zoom-label">Sala pesi</div></div></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay-2" onclick="openLightbox('https://images.pexels.com/photos/4162585/pexels-photo-4162585.jpeg?auto=compress&cs=tinysrgb&w=900&q=90')">
+        <img class="gallery-img" src="https://images.pexels.com/photos/4162585/pexels-photo-4162585.jpeg?auto=compress&cs=tinysrgb&w=600&q=85" alt="Allenamento funzionale" />
+        <div class="gallery-overlay"><div class="gallery-zoom"><div class="gallery-zoom-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div><div class="gallery-zoom-label">Allenamento funzionale</div></div></div>
+      </div>
+      <!-- Riga 2: tre quadrate -->
+      <div class="gallery-item reveal reveal-delay-3" onclick="openLightbox('https://images.pexels.com/photos/3076509/pexels-photo-3076509.jpeg?auto=compress&cs=tinysrgb&w=900&q=90')">
+        <img class="gallery-img" src="https://images.pexels.com/photos/3076509/pexels-photo-3076509.jpeg?auto=compress&cs=tinysrgb&w=600&q=85" alt="Kettlebell training" />
+        <div class="gallery-overlay"><div class="gallery-zoom"><div class="gallery-zoom-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div><div class="gallery-zoom-label">Kettlebell training</div></div></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay-4" onclick="openLightbox('https://images.pexels.com/photos/4164761/pexels-photo-4164761.jpeg?auto=compress&cs=tinysrgb&w=900&q=90')">
+        <img class="gallery-img" src="https://images.pexels.com/photos/4164761/pexels-photo-4164761.jpeg?auto=compress&cs=tinysrgb&w=600&q=85" alt="Personal training" />
+        <div class="gallery-overlay"><div class="gallery-zoom"><div class="gallery-zoom-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div><div class="gallery-zoom-label">Personal training</div></div></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay-5" onclick="openLightbox('https://images.pexels.com/photos/2261482/pexels-photo-2261482.jpeg?auto=compress&cs=tinysrgb&w=900&q=90')">
+        <img class="gallery-img" src="https://images.pexels.com/photos/2261482/pexels-photo-2261482.jpeg?auto=compress&cs=tinysrgb&w=600&q=85" alt="Stretching e mobility" />
+        <div class="gallery-overlay"><div class="gallery-zoom"><div class="gallery-zoom-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div><div class="gallery-zoom-label">Stretching e mobility</div></div></div>
+      </div>
+      <!-- Riga 3: 1 quadrata + immagine larga -->
+      <div class="gallery-item reveal reveal-delay-1" onclick="openLightbox('https://images.pexels.com/photos/1552108/pexels-photo-1552108.jpeg?auto=compress&cs=tinysrgb&w=900&q=90')">
+        <img class="gallery-img" src="https://images.pexels.com/photos/1552108/pexels-photo-1552108.jpeg?auto=compress&cs=tinysrgb&w=600&q=85" alt="Cardio area" />
+        <div class="gallery-overlay"><div class="gallery-zoom"><div class="gallery-zoom-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div><div class="gallery-zoom-label">Cardio area</div></div></div>
+      </div>
+      <div class="gallery-item wide reveal reveal-delay-2" onclick="openLightbox('https://images.pexels.com/photos/3253501/pexels-photo-3253501.jpeg?auto=compress&cs=tinysrgb&w=1200&q=90')">
+        <img class="gallery-img" src="https://images.pexels.com/photos/3253501/pexels-photo-3253501.jpeg?auto=compress&cs=tinysrgb&w=900&q=85" alt="Corso in gruppo" />
+        <div class="gallery-overlay"><div class="gallery-zoom"><div class="gallery-zoom-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div><div class="gallery-zoom-label">Corso in gruppo</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" onclick="closeLightbox()">
+    <button id="lightbox-close" onclick="closeLightbox()" aria-label="Chiudi">
+      <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <img id="lightbox-img" src="" alt="Gallery preview" onclick="event.stopPropagation()" />
+  </div>
+</section>
+
+<!-- ===== PRICING ===== -->
+<section id="abbonamenti" class="section-padding">
+  <div class="container-wide">
+    <div class="pricing-header reveal">
+      <span class="label-tag" style="display:block;margin-bottom:1rem;">Abbonamenti</span>
+      <h2 class="heading-lg pricing-h2">
+        Scegli il tuo<br>
+        <span class="text-orange">piano.</span>
+      </h2>
+      <p class="pricing-sub" style="margin-top:1.25rem;">
+        Prezzi trasparenti, senza costi nascosti. Tutti i piani includono accesso
+        a spogliatoi, docce e area lounge.
+      </p>
+    </div>
+
+    <div class="pricing-grid">
+
+      <!-- Mensile -->
+      <div class="pricing-card reveal reveal-delay-1">
+        <div class="pricing-inner">
+          <div class="pricing-header-block">
+            <div class="pricing-name">Mensile</div>
+            <div class="pricing-price-row">
+              <span class="pricing-price">€55</span>
+              <span class="pricing-period">/mese</span>
+            </div>
+            <p class="pricing-desc">Perfetto per chi vuole provare senza vincoli.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Accesso sala pesi illimitato</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">4 corsi inclusi/mese</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Armadietto personale</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Consulenza iniziale gratuita</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">App di prenotazione</span></li>
+          </ul>
+          <button onclick="scrollTo('#contatti')" class="pricing-cta">Inizia ora</button>
+        </div>
+      </div>
+
+      <!-- Trimestrale (highlighted) -->
+      <div class="pricing-card highlight reveal reveal-delay-2">
+        <div class="pricing-badge"><span>Più scelto</span></div>
+        <div class="pricing-inner">
+          <div class="pricing-header-block">
+            <div class="pricing-name">Trimestrale</div>
+            <div class="pricing-price-row">
+              <span class="pricing-price">€44</span>
+              <span class="pricing-period">/mese</span>
+            </div>
+            <p class="pricing-desc">Il più scelto. Risparmio e flessibilità.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Accesso sala pesi illimitato</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Corsi inclusi illimitati</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Armadietto personale</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Consulenza iniziale gratuita</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">App di prenotazione</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Check-up composizione corporea</span></li>
+          </ul>
+          <button onclick="scrollTo('#contatti')" class="pricing-cta">Scegli questo piano</button>
+        </div>
+      </div>
+
+      <!-- Annuale -->
+      <div class="pricing-card reveal reveal-delay-3">
+        <div class="pricing-inner">
+          <div class="pricing-header-block">
+            <div class="pricing-name">Annuale</div>
+            <div class="pricing-price-row">
+              <span class="pricing-price">€35</span>
+              <span class="pricing-period">/mese</span>
+            </div>
+            <p class="pricing-desc">Massimo risparmio per chi fa sul serio.</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Accesso sala pesi illimitato</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Corsi inclusi illimitati</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Armadietto personale</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Consulenza iniziale gratuita</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">App di prenotazione</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Check-up composizione corporea</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">2 sessioni PT incluse/anno</span></li>
+            <li class="pricing-feature"><div class="pricing-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><span class="pricing-feature-text">Freeze fino a 30 giorni/anno</span></li>
+          </ul>
+          <button onclick="scrollTo('#contatti')" class="pricing-cta">Inizia ora</button>
+        </div>
+      </div>
+    </div>
+
+    <p class="reveal pricing-note">
+      Tutti i prezzi sono IVA inclusa. Iscrizione una tantum: €30. Possibilità di rateizzazione disponibile.
+    </p>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials-section section-padding">
+  <div class="container-wide">
+    <div class="testimonials-header reveal">
+      <span class="label-tag" style="display:block;margin-bottom:1rem;">Recensioni</span>
+      <h2 class="heading-lg testimonials-h2">
+        Lo dicono i<br>
+        <span class="text-orange">nostri membri.</span>
+      </h2>
+    </div>
+
+    <div class="reveal rating-overview">
+      <div class="rating-main">
+        <div class="rating-num">4.9</div>
+        <div class="rating-stars">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <div class="rating-label">Media su Google</div>
+      </div>
+      <div class="rating-divider"></div>
+      <div class="rating-stats">
+        <div class="rating-stat"><div class="rating-stat-num">98%</div><div class="rating-stat-label">Consiglierebbe</div></div>
+        <div class="rating-stat"><div class="rating-stat-num">4.8</div><div class="rating-stat-label">Pulizia</div></div>
+        <div class="rating-stat"><div class="rating-stat-num">4.9</div><div class="rating-stat-label">Staff</div></div>
+      </div>
+    </div>
+
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-quote-icon"><svg viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <div class="testimonial-highlight">Ambiente tranquillo e professionale</div>
+        <p class="testimonial-text">"Finalmente una palestra dove mi sento a mio agio. Non c'è quell'aria pesante da "palestra seria" — è professionale ma accessibile. I trainer sono disponibili senza essere invadenti."</p>
+        <div class="testimonial-footer">
+          <img class="testimonial-avatar" src="https://images.pexels.com/photos/3310695/pexels-photo-3310695.jpeg?auto=compress&cs=tinysrgb&w=200&q=80" alt="Giulia R." />
+          <div><div class="testimonial-name">Giulia R.</div><div class="testimonial-since">Membro dal 2022</div></div>
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-quote-icon"><svg viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <div class="testimonial-highlight">Risultati concreti e misurabili</div>
+        <p class="testimonial-text">"Ho cambiato tre palestre prima di trovare Forge. La differenza è enorme: attrezzatura di qualità, spazi sempre puliti, e un approccio all'allenamento che funziona davvero. Ho perso 12kg in 8 mesi con Marco."</p>
+        <div class="testimonial-footer">
+          <img class="testimonial-avatar" src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=200&q=80" alt="Tommaso B." />
+          <div><div class="testimonial-name">Tommaso B.</div><div class="testimonial-since">Membro dal 2021</div></div>
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal reveal-delay-3">
+        <div class="testimonial-quote-icon"><svg viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg></div>
+        <div class="testimonial-highlight">Approccio personalizzato e curativo</div>
+        <p class="testimonial-text">"Avevo un problema alla schiena da anni. Luca ha costruito un percorso di mobilità su misura per me. Ora mi alleno senza dolori e ho capito come muovermi correttamente. Consigliatissima."</p>
+        <div class="testimonial-footer">
+          <img class="testimonial-avatar" src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=200&q=80" alt="Alessia M." />
+          <div><div class="testimonial-name">Alessia M.</div><div class="testimonial-since">Membro dal 2023</div></div>
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contatti" class="section-padding">
+  <div class="container-wide">
+    <div class="contact-header reveal">
+      <span class="label-tag" style="display:block;margin-bottom:1rem;">Contatti</span>
+      <h2 class="heading-lg contact-h2">
+        Prenota il tuo<br>
+        <span class="text-orange">primo allenamento.</span>
+      </h2>
+      <p class="contact-sub" style="margin-top:1.25rem;">
+        Compila il form, ti ricontattiamo entro 24 ore per fissare una visita gratuita e senza impegno.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+
+      <!-- Info panel -->
+      <div>
+        <div class="contact-map reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2798.3793480183455!2d9.163529376906968!3d45.454518671074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c17bc44d01e9%3A0x2a22254fd68b9abb!2sVia+Tortona%2C+14%2C+20144+Milano+MI!5e0!3m2!1sit!2sit!4v1700000000000!5m2!1sit!2sit"
+            width="100%"
+            height="100%"
+            style="border:0; display:block;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Forge Studio — Via Tortona 14, Milano">
+          </iframe>
+        </div>
+
+        <div class="reveal contact-info-list">
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div>
+              <div class="contact-info-label">Indirizzo</div>
+              <div class="contact-info-value">Via Tortona 14, 20144 Milano</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.59 1.25h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.54a16 16 0 0 0 6 6l.54-1.34a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.25 15z"/></svg></div>
+            <div>
+              <div class="contact-info-label">Telefono</div>
+              <div class="contact-info-value">+39 02 1234 5678</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <div>
+              <div class="contact-info-label">Email</div>
+              <div class="contact-info-value">info@forgestudio.it</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div>
+              <div class="contact-info-label">Orari</div>
+              <div>
+                <div class="contact-hours-row"><span class="contact-hours-day">Lunedì – Venerdì</span><span class="contact-hours-time">06:30 – 22:30</span></div>
+                <div class="contact-hours-row"><span class="contact-hours-day">Sabato</span><span class="contact-hours-time">08:00 – 20:00</span></div>
+                <div class="contact-hours-row"><span class="contact-hours-day">Domenica</span><span class="contact-hours-time">09:00 – 17:00</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="reveal reveal-right">
+        <div class="contact-form-wrap">
+          <div id="form-success" class="form-success">
+            <div class="form-success-icon">
+              <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3 class="form-success-title">Messaggio inviato!</h3>
+            <p class="form-success-p">Grazie per averci contattato. Ti risponderemo entro 24 ore per organizzare la tua visita gratuita.</p>
+          </div>
+
+          <form id="contact-form" onsubmit="submitForm(event)">
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label">Nome e Cognome *</label>
+                <input type="text" class="form-input" required placeholder="Mario Rossi" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email *</label>
+                <input type="email" class="form-input" required placeholder="mario@email.it" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Telefono</label>
+              <input type="tel" class="form-input" placeholder="+39 333 000 0000" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Mi interessa principalmente</label>
+              <select class="form-select">
+                <option value="">Seleziona un servizio</option>
+                <option value="sala-pesi">Sala Pesi</option>
+                <option value="personal">Personal Training</option>
+                <option value="functional">Functional Training</option>
+                <option value="mobility">Mobility & Stretching</option>
+                <option value="group">Small Group Classes</option>
+                <option value="abbonamento">Info Abbonamenti</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Messaggio</label>
+              <textarea class="form-textarea" rows="4" placeholder="Raccontaci i tuoi obiettivi o fai una domanda..."></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="submit-btn">
+              <div class="form-spinner" id="form-spinner"></div>
+              <span id="submit-text">
+                Invia messaggio
+                <svg viewBox="0 0 24 24" style="display:inline;vertical-align:middle;margin-left:4px;"><polyline points="9 18 15 12 9 6"/></svg>
+              </span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-main">
+    <div class="container-wide">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-box"><span>FS</span></div>
+            <span class="footer-logo-text">Forge <span class="text-orange">Studio</span></span>
+          </div>
+          <p class="footer-tagline">Una palestra moderna e accessibile nel cuore di Milano. Allenamento serio, comunità reale.</p>
+          <div class="footer-socials">
+            <button class="footer-social" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button class="footer-social" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </button>
+            <button class="footer-social" aria-label="YouTube">
+              <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.97C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.97A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Link rapidi</div>
+          <div class="footer-links">
+            <button onclick="scrollTo('#chi-siamo')">Chi Siamo</button>
+            <button onclick="scrollTo('#servizi')">Servizi</button>
+            <button onclick="scrollTo('#trainer')">Trainer</button>
+            <button onclick="scrollTo('#gallery')">Gallery</button>
+            <button onclick="scrollTo('#abbonamenti')">Abbonamenti</button>
+            <button onclick="scrollTo('#contatti')">Contatti</button>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Servizi</div>
+          <ul class="footer-links">
+            <li><span>Sala Pesi</span></li>
+            <li><span>Personal Training</span></li>
+            <li><span>Functional Training</span></li>
+            <li><span>Mobility & Stretching</span></li>
+            <li><span>Small Group Classes</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Contatti</div>
+          <div class="footer-contact-info">
+            <div>Via Tortona 14<br>20144 Milano (MI)</div>
+            <div>+39 02 1234 5678</div>
+            <div>info@forgestudio.it</div>
+            <div class="time">Lun–Ven: 06:30 – 22:30<br>Sab: 08:00 – 20:00<br>Dom: 09:00 – 17:00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container-wide footer-bottom-inner">
+      <span class="footer-copy">© 2024 Forge Studio S.r.l. — P.IVA IT12345678901 — Tutti i diritti riservati</span>
+      <span class="footer-disclaimer">Questo sito è un progetto fittizio realizzato a scopo dimostrativo per portfolio.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
